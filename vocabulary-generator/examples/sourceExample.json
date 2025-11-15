@@ -1,0 +1,27 @@
+{
+  "word": "instinctively",
+  "contexts": [
+    {
+      "text": "The astronaut moved instinctively, reaching for the safety tether as the spacecraft lurched unexpectedly.",
+      "source": "NASA Mission Report - Apollo Chronicles",
+      "relevanceScore": 0.9,
+      "gradeAppropriate": true
+    },
+    {
+      "text": "When the tiny lizard ran across the floor, the child jumped instinctively and pulled his feet up onto the chair.",
+      "source": "Children's Natural Reactions Study",
+      "relevanceScore": 0.85,
+      "gradeAppropriate": true
+    },
+    {
+      "text": "She found herself instinctively walking past that particular shelf, as if some invisible force was guiding her steps.",
+      "source": "Matilda by Roald Dahl",
+      "relevanceScore": 0.95,
+      "gradeAppropriate": true
+    }
+  ],
+  "selectedContext": {
+    "text": "She found herself instinctively walking past that particular shelf, as if some invisible force was guiding her steps.",
+    "source": "Matilda by Roald Dahl"
+  }
+}

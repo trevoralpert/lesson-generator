@@ -1,0 +1,43 @@
+{
+  "name": "logical-fallacy-lesson-generator",
+  "version": "1.0.0",
+  "description": "AI-powered vocabulary lesson generator using Direct Instruction methodology for teaching logical fallacies",
+  "main": "vocabulary-generator/index.ts",
+  "scripts": {
+    "generate:all": "tsx vocabulary-generator/generate-logical-fallacies.ts",
+    "generate:test": "tsx vocabulary-generator/test-fallacies-small.ts",
+    "export": "tsx vocabulary-generator/export-logical-fallacies.ts",
+    "verify": "tsx vocabulary-generator/verify-fallacies-setup.ts",
+    "test:generator": "tsx vocabulary-generator/test-generator.ts",
+    "test:batch": "tsx vocabulary-generator/test-batch-generator.ts"
+  },
+  "keywords": [
+    "education",
+    "ai",
+    "vocabulary",
+    "direct-instruction",
+    "logical-fallacies",
+    "lesson-generator",
+    "openai",
+    "gemini"
+  ],
+  "author": "Trevor Alpert",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.3",
+    "p-limit": "^7.2.0",
+    "uuid": "^11.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

@@ -1,0 +1,377 @@
+{
+  "id": "vocabulary-instinctively",
+  "title": "Faultless Vocabulary Instruction: 'Instinctively'",
+  "description": "A vocabulary lesson teaching the word 'instinctively' using structural precision methods. Students explore the word's meaning through concrete examples, establish boundaries, and apply their understanding.",
+  "prerequisites": [
+    "Basic English comprehension",
+    "Ability to follow multi-step directions",
+    "Understanding of gestures and actions"
+  ],
+  "correctionProcedure": "Remember: instinctively means to do something without thinking because it feels natural or automatic. Let's practice with the gesture for 'without thinking'.",
+  "steps": [
+    {
+      "id": 1,
+      "teacher": "Today we're going to learn a special word from the book Matilda. In the story, it says that Mrs. Phelps 'found herself instinctively walking past that particular shelf.' What do you think 'instinctively' might mean in this sentence?",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Introduction: Context from Source",
+      "linkedToNext": true,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "From Matilda:",
+          "subtitle": "Mrs. Phelps found herself instinctively walking past that particular shelf"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "teacher": "Let's explore exactly what this word means. The word is 'instinctively'. Say it with me: instinctively.",
+      "expectedResponse": "Instinctively",
+      "responseType": "exact",
+      "part": "Step 1: Core Meaning",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "instinctively",
+          "subtitle": "New Vocabulary Word"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "teacher": "Instinctively means 'to do something without thinking because it feels natural or automatic.' The most important parts of our rule are: 'do something without thinking' AND 'it feels natural or automatic'. Both parts must be true.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 1: Core Meaning",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "instinctively",
+          "subtitle": "without thinking • natural • automatic"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "teacher": "When we say 'without thinking', we're going to use this gesture. [Teacher demonstrates a quick, unplanned hand movement]. Let's all try the gesture when I say the words. Ready? 'Without thinking'.",
+      "expectedResponse": "[Students perform the quick, unplanned hand movement while saying 'without thinking']",
+      "responseType": "action",
+      "action": "Student performs gesture",
+      "part": "Step 1: Core Meaning",
+      "isDemo": true,
+      "visual": {
+        "type": "demo",
+        "content": {
+          "action": "text_demo",
+          "text": "Practice the gesture:",
+          "subtitle": "Quick, unplanned hand movement"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "teacher": "Listen to this example. A drop of scalding tea spilt onto her hand, and she threw the cup away. She did that instinctively.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 1:",
+          "subtitle": "She threw the cup away instinctively"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "teacher": "That's instinctively because it was done without thought [gesture] and automatically.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "✓ Instinctively",
+          "subtitle": "without thought • automatic"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "teacher": "Here's another one. When the tiny lizard ran across the floor, the child jumped and pulled his feet up. He jumped instinctively.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 2:",
+          "subtitle": "He jumped instinctively"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "teacher": "Why is this instinctively? Let's say it together: because it was done...",
+      "expectedResponse": "without thought and automatically",
+      "responseType": "contains",
+      "keywords": ["without", "thought", "automatically"],
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Complete the rule:",
+          "subtitle": "Because it was done..."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "teacher": "Next example. The phone rings late at night; her hand reaches out to silence it without waking up. She reached for it instinctively.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 3:",
+          "subtitle": "Reached without waking up"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "teacher": "When I slipped on the wet tiles, my arms flailed out to catch my balance. My arms flailed out instinctively because?",
+      "expectedResponse": "it was done without thought and automatically",
+      "responseType": "contains",
+      "keywords": ["without", "thought", "automatically"],
+      "part": "Step 2: Positive Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Example 4:",
+          "subtitle": "Arms flailed to catch balance"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "teacher": "Now let's look at when something is NOT instinctively. Listen carefully. When his friend looked upset, he put his hand on her shoulder right away. Is this instinctively?",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 3: Negative Boundary",
+      "linkedToNext": true,
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Put hand on shoulder right away"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "teacher": "This could be instinctively. But watch what happens when I change it. When his friend looked upset, he thought about what to say or do, then put his hand on her shoulder. Is this instinctively now?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "part": "Step 3: Negative Boundary",
+      "note": "If student says 'Yes', remind them: 'Remember our rule. Instinctively means without thinking AND automatic. Did he think about it first?'",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Thought first, then put hand on shoulder"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "teacher": "Correct! This is NOT instinctively because he thought about it first. The rule says 'without thinking', but here he DID think. This shows us that when conscious thought is involved, it's not instinctively.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 3: Negative Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Key Rule:",
+          "subtitle": "Conscious thought = NOT instinctively"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "teacher": "Here's another negative example. She watched the glass fall, decided to catch it, and carefully reached for it. Is this instinctively?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "part": "Step 3: Negative Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Watched, decided, carefully reached"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "teacher": "Right! This fails BOTH parts of our rule. She thought about it (decided) AND it wasn't automatic (carefully reached). For something to be instinctively, it needs to be without thinking AND automatic.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 3: Negative Boundary",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "✗ Not Instinctively",
+          "subtitle": "Has thinking • Not automatic"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "teacher": "Now it's your turn. I'll give you a new situation. You tell me: Is this instinctively? Yes or No. The mountain climber spent five minutes finding the safest path.",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "part": "Step 4: Test Understanding",
+      "note": "If student says 'Yes', ask: 'Let's check our rule. Did the climber think about the path? How long? Was it automatic?'",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Mountain climber spent 5 minutes finding path"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "teacher": "Correct. Why is this not an example of instinctively? Use the sentence frame: 'This is not an example of instinctively because...'",
+      "expectedResponse": "This is not an example of instinctively because the climber spent five minutes planning and thinking",
+      "responseType": "contains",
+      "keywords": ["not", "because", "spent", "minutes", "planning", "thinking"],
+      "part": "Step 4: Test Understanding",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Complete:",
+          "subtitle": "This is not an example of instinctively because..."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "teacher": "Next one. You pull your hand away from a sharp object before your brain registers pain. Is this instinctively? Yes or No.",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "part": "Step 4: Test Understanding",
+      "note": "If student says 'No', ask: 'Did you decide to move your hand, or did it just happen automatically, without thought?'",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Pull hand away before brain registers pain"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "teacher": "Perfect! Why is this an example of instinctively? Use the frame: 'This is an example of instinctively because...'",
+      "expectedResponse": "This is an example of instinctively because you pull your hand away automatically without thinking",
+      "responseType": "contains",
+      "keywords": ["example", "because", "automatically", "without", "thinking"],
+      "part": "Step 4: Test Understanding",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Complete:",
+          "subtitle": "This is an example of instinctively because..."
+        }
+      }
+    },
+    {
+      "id": 20,
+      "teacher": "The chess player thinks about her next move for ten minutes. Is this instinctively?",
+      "expectedResponse": "No",
+      "responseType": "exact",
+      "part": "Step 4: Test Understanding",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Chess player thinks for ten minutes"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "teacher": "Correct! This is NOT instinctively because there's lots of thinking and planning - the opposite of our rule. Last one: The dog immediately runs to its owner during a thunderstorm. Is this instinctively?",
+      "expectedResponse": "Yes",
+      "responseType": "exact",
+      "part": "Step 4: Test Understanding",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Is this instinctively?",
+          "subtitle": "Dog immediately runs to owner in storm"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "teacher": "Excellent. Why is this an example of instinctively?",
+      "expectedResponse": "This is an example of instinctively because the dog ran immediately without thinking or making a plan",
+      "responseType": "contains",
+      "keywords": ["example", "because", "immediately", "without", "thinking"],
+      "part": "Step 4: Test Understanding",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Complete:",
+          "subtitle": "This is an example of instinctively because..."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "teacher": "Now let's return to the sentence from Matilda. Remember, it said that Mrs. Phelps 'found herself instinctively walking past that particular shelf.'",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 5: Connect to Source",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "From Matilda:",
+          "subtitle": "Mrs. Phelps found herself instinctively walking..."
+        }
+      }
+    },
+    {
+      "id": 24,
+      "teacher": "Applying our rule, what does this tell us about how Mrs. Phelps was walking?",
+      "expectedResponse": "She walked without thinking about it",
+      "responseType": "contains",
+      "keywords": ["without", "thinking"],
+      "part": "Step 5: Connect to Source",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "What does this tell us?",
+          "subtitle": "How was Mrs. Phelps walking?"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "teacher": "That's right. She didn't stop and think, which matches our negative example. Her body simply moved on its own, which matches our positive examples. You have successfully learned the word 'instinctively'.",
+      "expectedResponse": "",
+      "responseType": "none",
+      "part": "Step 5: Connect to Source",
+      "visual": {
+        "type": "text_only",
+        "content": {
+          "text": "Success! 🎉",
+          "subtitle": "You've mastered 'instinctively'"
+        }
+      }
+    }
+  ]
+}
