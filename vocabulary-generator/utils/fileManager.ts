@@ -7,7 +7,7 @@ import {
   SourceContextResult 
 } from '../types';
 
-const DATA_DIR = path.join(process.cwd(), 'src/app/data');
+const DATA_DIR = path.join(process.cwd(), 'generated-lessons');
 
 export class FileManager {
   private ensureDir = async (dirPath: string): Promise<void> => {

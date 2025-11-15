@@ -11,7 +11,7 @@ node_modules/
 .env.production.local
 
 # Generated lessons (keep these in separate repo)
-src/app/data/vocabulary-lessons/
+generated-lessons/
 fallacy-lessons-for-export/
 
 # Logs
